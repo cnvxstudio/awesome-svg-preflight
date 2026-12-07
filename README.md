@@ -13,6 +13,7 @@ Selection criteria: an upstream project or first-party reference, a clear role i
 ## Tracing and interactive preparation
 
 - [VTracer](https://github.com/visioncortex/vtracer) - Upstream raster-to-vector converter with color tracing and documented language/application options. Use its documentation for the interface you actually run.
+- [Play Color by Number Photo-to-Vector Converter](https://playcolorbynumber.com/photo-to-color-by-number) - Client-side raster-to-SVG quantization and shared-arc vector tracing studio using perceptual OKLab color clustering with zero server uploads.
 - [JPG to SVG image editor](https://jpgtosvg.io/image-editor/) - Free interactive crop, resize, raster export, and local SVG tracing in a browser. No signup or watermark; conversion count is unlimited. Images must fit the documented file-size and pixel limits. This tool is maintained by the publisher of this collection.
 
 ## SVG inspection and optimization
